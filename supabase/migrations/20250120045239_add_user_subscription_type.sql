@@ -1,0 +1,2 @@
+ALTER TABLE users
+ADD COLUMN subscription_type VARCHAR(255) DEFAULT 'free' NOT NULL;

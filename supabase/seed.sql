@@ -1,0 +1,16 @@
+-- INSERT INTO
+--     users (
+--         id,
+--         name,
+--         email,
+--         password,
+--         role
+--     )
+-- VALUES (
+--         uuid_generate_v4 (),
+--         'Admin',
+--         'blazecode@gmail.com',
+--         '$2b$07$oCYmTl5m5pO0LYjmRLqtqudX0JTOUz/1jloIfiQnF7GDl.PQweBOC',
+--         'super_admin'
+--     )
+-- ON CONFLICT (email) DO NOTHING;

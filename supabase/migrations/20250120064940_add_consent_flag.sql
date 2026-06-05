@@ -1,0 +1,1 @@
+ALTER TABLE form_data ADD COLUMN has_consent BOOLEAN DEFAULT TRUE;

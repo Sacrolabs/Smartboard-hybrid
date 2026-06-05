@@ -1,0 +1,2 @@
+ALTER TABLE boards DROP COLUMN user_email;
+ALTER TABLE boards ADD COLUMN shipped BOOLEAN DEFAULT false;
