@@ -13,6 +13,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* The original SPA always rendered on a light canvas (browser default).
+   Pin it so OS dark-mode preference can't invert the theme. */
+body {
+  @apply bg-white text-primary-900;
+}
+
 /* Hamburger button */
 .hamburger {
   cursor: pointer;

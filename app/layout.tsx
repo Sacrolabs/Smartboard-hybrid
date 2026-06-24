@@ -3,8 +3,9 @@ import './globals.css'
 import Providers from '../components/Providers'
 
 export const metadata: Metadata = {
-  title: 'Smartboards',
-  description: 'Smartboards'
+  title: 'Smart Boards',
+  description: 'Smart Boards',
+  icons: { icon: '/logo.png' }
 }
 
 export default function RootLayout({
